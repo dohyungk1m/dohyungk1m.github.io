@@ -150,6 +150,12 @@ em {
   color: var(--text-muted);
 }
 
+.pub-note {
+  color: var(--text-muted);
+  font-style: normal;
+  font-size: 14px;
+}
+
 /* Dark mode toggle */
 .theme-toggle {
   margin-top: 20px;
